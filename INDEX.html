@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Creative Image Gallery</title>
+
+    <!-- CSS Connection -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="header">
+        <nav class="navbar">
+            <h2>Pixel<span>Gallery</span></h2>
+            <p>Discover. Explore. Experience.</p>
+        </nav>
+
+        <div class="hero">
+            <h1>Explore the world with images</h1>
+            <p>A collection of beautiful moments and creative photography.</p>
+        </div>  
+    </header>
+
+    <!-- Main Gallery Section -->
+    <main class="container">
+
+        <!-- Search -->
+        <div class="search-box">
+            <input
+                type="text"
+                id="searchInput"
+                placeholder="Search for images..."
+            >
+        </div>
+
+        <!-- Category Filters -->
+        <div class="filters">
+            <button class="filter-btn active" data-category="all">All</button>
+            <button class="filter-btn" data-category="nature">Nature</button>
+            <button class="filter-btn" data-category="architecture">Architecture</button>
+            <button class="filter-btn" data-category="technology">Technology</button>
+            <button class="filter-btn" data-category="travel">Travel</button>
+             <button class="filter-btn" data-category="Animals">Animals</button>
+        </div>
+
+        <!-- Gallery -->
+        <section class="gallery" id="gallery">
+
+            <div class="gallery-item" data-category="nature" data-title="Mountain Nature">
+                <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=900" alt="Mountain landscape">
+                <div class="image-info">
+                    <h3>Mountain Nature</h3>
+                    <p>Nature</p>
+                </div>
+            </div>
+
+            <div class="gallery-item" data-category="nature" data-title="Farm Landscape">
+                <img src="https://plus.unsplash.com/premium_photo-1661811677567-6f14477aa1fa?q=80&w=1476&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" alt="Farm Landscape">
+                <div class="image-info">
+                    <h3>Farm Landscape</h3>
+                    <p>Nature</p>
+                </div>
+            </div>
+
+
+            <div class="gallery-item" data-category="architecture" data-title="Modern Architecture">
+                <img src="https://images.unsplash.com/photo-1487958449943-2429e8be8625?w=900" alt="Modern building">
+                <div class="image-info">
+                    <h3>Modern Architecture</h3>
+                    <p>Architecture</p>
+                </div>
+            </div>
+
+            <div class="gallery-item" data-category="technology" data-title="Technology Circuit">
+                <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?w=900" alt="Technology circuit">
+                <div class="image-info">
+                    <h3>Technology Circuit</h3>
+                    <p>Technology</p>
+                </div>
+            </div>
+
+            <div class="gallery-item" data-category="nature" data-title="Mountain Lake">
+                <img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?w=900" alt="Mountain lake">
+                <div class="image-info">
+                    <h3>Mountain Lake</h3>
+                    <p>Nature</p>
+                </div>
+            </div>
+
+            <div class="gallery-item" data-category="architecture" data-title="Urban Building">
+                <img src="https://images.unsplash.com/photo-1511818966892-d7d671e672a2?w=900" alt="Urban building">
+                <div class="image-info">
+                    <h3>Urban Building</h3>
+                    <p>Architecture</p>
+                </div>
+            </div>
+
+            <div class="gallery-item" data-category="technology" data-title="Digital Workspace">
+                <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?w=900" alt="Digital workspace">
+                <div class="image-info">
+                    <h3>Digital Workspace</h3>
+                    <p>Technology</p>
+                </div>
+            </div>
+
+            <div class="gallery-item" data-category="nature" data-title="Green Forest">
+                <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=900" alt="Green forest">
+                <div class="image-info">
+                    <h3>Green Forest</h3>
+                    <p>Nature</p>
+                </div>
+            </div>
+
+            <div class="gallery-item" data-category="travel" data-title="Beautiful Travel Destination">
+                <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=900" alt="Travel destination">
+                <div class="image-info">
+                    <h3>Beautiful Destination</h3>
+                    <p>Travel</p>
+                </div>
+            </div>
+
+            <div class="gallery-item" data-category="travel" data-title="Ocean Adventure">
+                <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=900" alt="Ocean beach">
+                <div class="image-info">
+                    <h3>Ocean Adventure</h3>
+                    <p>Travel</p>
+                </div>
+            </div>
+
+            <div class="gallery-item" data-category="nature" data-title="Waterfall">
+                <img src="https://images.unsplash.com/photo-1432405972618-c60b0225b8f9?w=900" alt="Waterfall">
+                <div class="image-info">
+                    <h3>Waterfall</h3>
+                    <p>Nature</p>
+                </div>
+            </div>
+
+            <div class="gallery-item" data-category="architecture" data-title="City Architecture">
+                <img src="https://images.unsplash.com/photo-1519608487953-e999c86e7455?w=900" alt="City skyline">
+                <div class="image-info">
+                    <h3>City Architecture</h3>
+                    <p>Architecture</p>
+                </div>
+            </div>
+
+            <div class="gallery-item" data-category="technology" data-title="Computer Technology">
+                <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=900" alt="Computer workspace">
+                <div class="image-info">
+                    <h3>Computer Technology</h3>
+                    <p>Technology</p>
+                </div>
+            </div>
+
+            <div class="gallery-item" data-category="nature" data-title="The Great Himalayas">
+                <img src="https://images.unsplash.com/photo-1617380613434-7495e9b45dfb?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" alt="The Great Himalayas">
+                <div class="image-info">
+                    <h3>The Great Himalayas</h3>
+                    <p>Nature</p>
+                </div>
+            </div>
+
+            <div class="gallery-item" data-category="Animals" data-title="Siberian Tiger">
+                <img src="https://images.unsplash.com/photo-1500463959177-e0869687df26?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" alt="Siberian Tiger">
+                <div class="image-info">
+                    <h3>Siberian Tiger</h3>
+                    <p>Animals</p>
+                </div>
+            </div>
+
+        </section>
+
+        <p id="noResults" class="no-results" hidden>
+            No images found. Try another search!
+        </p>
+
+    </main>
+
+    <!-- Lightbox -->
+    <div class="lightbox" id="lightbox">
+
+        <button class="close-btn" id="closeBtn" aria-label="Close">&times;</button>
+
+        <button class="nav-btn prev-btn" id="prevBtn" aria-label="Previous image">&#10094;</button>
+
+        <div class="lightbox-content">
+            <img src="" alt="Full-size gallery image" id="lightboxImage">
+
+            <div class="lightbox-caption">
+                <h3 id="lightboxTitle"></h3>
+                <p id="lightboxCategory"></p>
+                <span id="imageCounter"></span>
+            </div>
+        </div>
+
+        <button class="nav-btn next-btn" id="nextBtn" aria-label="Next image">&#10095;</button>
+
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <h3>PixelGallery</h3>
+        <p>Designed with HTML, CSS & JavaScript</p>
+        <p class="copyright">&copy; 2026 PixelGallery. All Rights Reserved.</p>
+    </footer>
+
+    <!-- JavaScript Connection -->
+    <script src="script.js"></script>
+
+</body>
+</html>
